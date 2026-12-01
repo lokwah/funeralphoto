@@ -28,6 +28,7 @@ const tips = [
   '可從過去的旅行照、親友婚照、公司或團體合照中選取找尋',
 ];
 const samples = [
+  { b: 'a', alt: '日常生活合照', cap: '合照裁出人像，換上莊重背景' },
   { b: 'b', alt: '家庭聚會合照', cap: '多人合照中精準裁出先人肖像' },
   { b: 'c', alt: '生活隨拍', cap: '整理背景、校正光影，保留原有神韻' },
 ];
@@ -57,7 +58,7 @@ const service = {
           <a class="btn btn-line" href={wa()} target="_blank" rel="noopener">WhatsApp 查詢</a>
         </div>
       </div>
-      <div class="hero-cmp"><Compare before="/assets/samples/sample-a-before.jpg" after="/assets/samples/sample-a-after.jpg" beforeAlt="修復前：日常生活合照" afterAlt="修復後：莊重個人肖像" ratio="3/4" eager caption="合照裁出人像，換上莊重背景" /></div>
+      <div class="hero-cmp"><Compare before="/assets/samples/sample-e-before.jpg" after="/assets/samples/sample-e-after.jpg" beforeAlt="修復前：酒樓聚會生活照，側面、背景雜亂" afterAlt="修復後：正面莊重肖像，純白背景" ratio="3/4" eager caption="生活照轉正面，換上純白背景" /></div>
     </div>
   </section>
 
@@ -71,7 +72,7 @@ const service = {
         <h2>成品規格</h2>
         <table class="spec">
           <tr><th>解像度</th><td>2250 × 3000 像素（675 萬像素）</td></tr>
-          <tr><th>比例</th><td>3:4 直向</td></tr>
+          <tr><th>比例</th><td>3:4（橫:直）直向</td></tr>
           <tr><th>格式</th><td>JPG 高清電子檔</td></tr>
           <tr><th>用途</th><td>交予殯儀館 / 沖印店 / 其他供應商</td></tr>
         </table>
@@ -88,7 +89,7 @@ const service = {
         <h2>由日常相片，變成莊重肖像</h2>
         <p class="lead">左右拖曳，親眼見證我們如何由生活相片，修復成莊重得體的個人肖像。</p>
       </div>
-      <div class="grid grid-2 two">
+      <div class="grid grid-3">
         {samples.map((s) => (
           <Compare before={`/assets/samples/sample-${s.b}-before.jpg`} after={`/assets/samples/sample-${s.b}-after.jpg`} beforeAlt={`修復前：${s.alt}`} afterAlt="修復後：莊重個人肖像" caption={s.cap} ratio="3/4" />
         ))}
