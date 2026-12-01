@@ -42,7 +42,7 @@ const service = {
 ---
 <Base
   title="車頭相・靈堂相・先人相修復 HK$300"
-  description={`香港車頭相、靈堂相、先人相修復，一口價 HK$${PRICES.single}／張。手機相、合照、舊相都可以：裁出先人、整理背景同儀容，交付 2250×3000 高清電子檔，最多 3 次修改。`}
+  description={`香港車頭相、靈堂相、先人相修復，一口價 HK$${PRICES.single}／張。手機相、合照、舊相都可以：裁出先人、整理背景同儀容，交付 3:4 高清電子檔，最多 3 次修改。`}
   crumbs={[{ label: '服務', href: '/services/portrait/' }, { label: '車頭相・靈堂相' }]}
   schema={[service]}
 >
@@ -76,7 +76,7 @@ const service = {
           <tr><th>格式</th><td>JPG 高清電子檔</td></tr>
           <tr><th>用途</th><td>交予殯儀館 / 沖印店 / 其他供應商</td></tr>
         </table>
-        <p class="muted small mt">請於下單前先向殯儀館、禮儀公司或印刷供應商確認，喪禮中使用的遺照或車頭相的尺寸一般為 15 吋。不同供應商的實體製作要求可能不同。</p>
+        <p class="notice mt"><strong>沖印前必須先向殯儀館或殯葬公司確認尺寸。</strong>車頭相最常見係長邊 15 吋（15 × 11.25 吋）；大型禮堂主靈台可能用 20 × 15 吋。不同供應商要求可能不同。<a href="/guide/portrait-types-size/">尺寸詳細說明 →</a></p>
         <p class="muted small">本服務以處理電子檔為主，建議提供相機、手機原檔、未壓縮檔案或掃描檔，以保留更多修復細節。如只持有實體舊相，本公司可代為安排翻拍或掃描，另收行政費用。</p>
       </div>
     </div>
@@ -140,6 +140,8 @@ const service = {
   .split > :first-child { align-self: center; }
   .price { margin: 8px 0 24px; }
   .mt { margin-top: 20px; }
+  .notice { font-size: var(--fs-sm); color: var(--ivory-dim); border-left: 2px solid var(--gold); padding-left: 14px; }
+  .notice strong { color: var(--gold-bright); font-weight: 500; }
   .hero-cmp { max-width: 420px; justify-self: center; width: 100%; }
   .two { max-width: 760px; }
   video { width: 100%; border-radius: var(--r-card); border: 1px solid var(--line); background: #000; }

@@ -10,6 +10,8 @@ export const SITE = {
   formUrl:
     'https://docs.google.com/forms/d/e/1FAIpQLSf457xOfiPYH9YBGjIJ4xzu6OHuA3pLVe3rDS6pabatgHRIsQ/viewform?usp=headerapp',
   ogImage: '/assets/og-image.jpg',
+  founded: 2012,
+  hours: '星期一至五 10:00–19:00',
   // 全站預設更新日期；個別頁面可以自己傳 updated 覆蓋
   updated: '2026-12-01',
 };

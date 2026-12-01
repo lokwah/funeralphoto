@@ -13,7 +13,7 @@ import { GOOGLE_PROFILE_URL } from '../data/reviews';
     <div class="container narrow">
       <span class="eyebrow">關於我哋</span>
       <h1>{SITE.name}</h1>
-      <p class="lead">由 {SITE.company} 營運。</p>
+      <p class="lead">由 {SITE.company} 營運。{SITE.company} 成立於 {SITE.founded} 年。</p>
       <blockquote class="quote">一張先人相片，不只是影像，而是家人對至親最後的記憶。我們以尖端數碼技術，配合莊重、細心及尊重的態度，修復舊相瑕疵、整理背景與儀容——同時堅持保留先人原有的五官、神韻與個人特徵，致力還原最自然、慈祥且具尊嚴的容顏。</blockquote>
 
       <h2>我們做咩</h2>
@@ -43,9 +43,9 @@ import { GOOGLE_PROFILE_URL } from '../data/reviews';
       <p>本服務以電子檔修復為主，不設實體相片沖印、相框或石碑製作。</p>
 
       <h2>聯絡我們</h2>
+      <p>服務時間：{SITE.hours}</p>
       <p>WhatsApp：<a href={wa()} target="_blank" rel="noopener">{SITE.phoneDisplay}</a>　Email：<a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
 
-      <div class="todo">【待補】服務時間（例如星期幾、幾點至幾點回覆 WhatsApp），同埋公司背景（例如幾時開始提供呢項服務）。唔肯定嘅可以唔寫。</div>
     </div>
   </section>
   <Cta />

@@ -8,7 +8,7 @@ export const GET: APIRoute = async () => {
   const u = (p: string) => `${SITE.url}${p}`;
   const body = `# ${SITE.name}
 
-> 香港車頭相、靈堂相、先人相、石碑相、瓷相及寵物遺照數碼修復服務，由 ${SITE.company} 營運。一口價 HK$${PRICES.single}／張（一人），雙人合葬瓷相 HK$${PRICES.double}，包最多 3 次修改，由落單到完成一般需時 ${TURNAROUND}，交付 2250×3000（3:4）高清 JPG 電子檔。只提供電子檔，不設實體沖印、相框或石碑製作。
+> 香港車頭相、靈堂相、先人相、石碑相、瓷相及寵物遺照數碼修復服務，由 ${SITE.company} 營運。一口價 HK$${PRICES.single}／張（一人），雙人合葬瓷相 HK$${PRICES.double}，包最多 3 次修改，由落單到完成一般需時 ${TURNAROUND}，交付 3:4（橫:直）直向高清 JPG 電子檔；沖印尺寸須先向殯儀館或殯葬公司確認（車頭相常見 15 × 11.25 吋）。只提供電子檔，不設實體沖印、相框或石碑製作。
 
 聯絡：WhatsApp ${SITE.phoneDisplay}；Email ${SITE.email}
 
