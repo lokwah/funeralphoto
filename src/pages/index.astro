@@ -10,17 +10,17 @@ import { REVIEWS, GOOGLE_PROFILE_URL } from '../data/reviews';
 // 客人最常見嘅情況：有手機相，但張相唔啱做車頭相
 const cases = [
   { t: '只有合照，冇單人相', d: '從合照中精準裁出先人，重新構圖成 3:4 直向肖像。' },
-  { t: '背景亂，喺餐廳或旅行時影', d: '專業去背，換成素雅、莊重嘅背景（預設純白）。' },
+  { t: '背景亂，喺餐廳或旅行時影', d: '專業褪底，換成素雅、莊重嘅背景（預設純白）。' },
   { t: '衫唔夠端莊', d: '可按要求修飾衣領或改為端莊衣著，落單時講明就得。' },
   { t: '唔係正面、頭歪、膊頭高低', d: '修正歪斜角度，平衡肩膀同頭部位置。' },
   { t: '光暗唔夠、膚色唔自然', d: '校正色彩、光線同膚色，令容貌自然安詳。' },
-  { t: '相太細，放大會矇', d: '改善低解像度同起格，輸出高清電子檔，放大沖印都清楚。' },
+  { t: '相太細，放大會矇', d: '改善低解像度同起格，輸出高清電子檔，放大曬相都清楚。' },
 ];
 
 const services = [
-  { href: '/services/portrait/', title: '車頭相・靈堂相・先人相修復', price: `HK$${PRICES.single}`, unit: '一人 / 一張', text: '手機相、合照、舊相都可以。裁出先人、整理背景同儀容，保留原有神韻，適合出殯、靈堂、訃告、石碑相或瓷相。' },
+  { href: '/services/portrait/', title: '車頭相・靈堂相・先人相修復', price: `HK$${PRICES.single}`, unit: '一人 / 一張', text: '手機相、合照、舊相都可以。裁出先人、整理背景同儀容，保留原有神韻，適合出殯、靈堂、訃聞、石碑相或瓷相。' },
   { href: '/services/double/', title: '雙人合葬・瓷相', price: `HK$${PRICES.double}`, unit: '雙人合照', text: '兩張單人相合成，或修復現有雙人合照。按男左女右排位，專為合葬、雙人瓷相及石碑相片而設。' },
-  { href: '/services/other/', title: '其他服務', price: `HK$${PRICES.pet} 起`, unit: '', text: '香港上門長者肖像拍攝、寵物遺照修復、USB-C 隨身碟備份、喪禮悼念冊設計及製作。' },
+  { href: '/services/other/', title: '其他服務', price: `HK$${PRICES.pet} 起`, unit: '', text: '香港上門長者肖像拍攝、寵物遺照修復、USB-C 雙頭 USB 手指備份、喪禮悼念冊設計及製作。' },
 ];
 
 const offers = {
@@ -31,7 +31,7 @@ const offers = {
     { '@type': 'Offer', name: '雙人先人瓷相（合葬用）修復及合成', price: String(PRICES.double), priceCurrency: 'HKD', url: `${SITE.url}/services/double/` },
     { '@type': 'Offer', name: '香港上門長者肖像拍攝', price: String(PRICES.elder), priceCurrency: 'HKD', url: `${SITE.url}/services/other/` },
     { '@type': 'Offer', name: '寵物遺照及紀念相片修復', price: String(PRICES.pet), priceCurrency: 'HKD', url: `${SITE.url}/services/other/` },
-    { '@type': 'Offer', name: 'USB-C 雙插頭隨身碟備份', price: String(PRICES.usb), priceCurrency: 'HKD', url: `${SITE.url}/services/other/` },
+    { '@type': 'Offer', name: 'USB-C 雙頭 USB 手指備份', price: String(PRICES.usb), priceCurrency: 'HKD', url: `${SITE.url}/services/other/` },
   ],
 };
 ---
@@ -56,7 +56,7 @@ const offers = {
         </div>
       </div>
       <div class="hero-media">
-        <Compare before="/assets/samples/sample-e-before.jpg" after="/assets/samples/sample-e-after.jpg" beforeAlt="修復前：酒樓聚會生活照，側面、背景雜亂" afterAlt="修復後：正面莊重肖像，純白背景" ratio="3/4" eager caption="左右拖曳：由聚會生活照，執成正面莊重肖像" />
+        <Compare before="/assets/samples/sample-e-before.jpg" after="/assets/samples/sample-e-after.jpg" beforeAlt="修復前：酒樓聚會生活照，側面、背景雜亂" afterAlt="修復後：正面莊重肖像，純白背景" ratio="3/4" eager caption="左右拉動：由聚會生活照，執成正面莊重肖像" />
       </div>
     </div>
   </section>
@@ -87,7 +87,7 @@ const offers = {
       <div class="section-head">
         <span class="eyebrow">真實修復示範</span>
         <h2>由日常相片，變成莊重肖像</h2>
-        <p class="lead">左右拖曳，親眼見證修復前後的分別。</p>
+        <p class="lead">左右拉動，親眼見證修復前後的分別。</p>
       </div>
       <div class="samples">
         <Compare before="/assets/samples/sample-b-before.jpg" after="/assets/samples/sample-b-after.jpg" beforeAlt="修復前：家庭聚會合照" afterAlt="修復後：莊重個人肖像" ratio="3/4" caption="多人合照中精準裁出先人肖像" />
@@ -95,10 +95,10 @@ const offers = {
         <div class="spec-box">
           <h3>固定成品規格</h3>
           <table class="spec">
-            <tr><th>沖印尺寸</th><td>必須先向殯儀館或殯葬公司確認</td></tr>
+            <tr><th>曬相尺寸</th><td>必須先向殯儀館或殯葬公司確認</td></tr>
             <tr><th>比例</th><td>3:4（橫:直）直向</td></tr>
             <tr><th>格式</th><td>JPG 高清電子檔</td></tr>
-            <tr><th>用途</th><td>交予殯儀館 / 沖印店 / 其他供應商</td></tr>
+            <tr><th>用途</th><td>交予殯儀館 / 曬相舖 / 其他供應商</td></tr>
           </table>
           <p class="muted small note">我們不會擅自改變先人的五官、年齡、表情或個人神韻。如相片本身有嚴重缺損，會先清楚說明可修復範圍，再由家屬決定是否進行。</p>
         </div>
@@ -166,7 +166,7 @@ const offers = {
     <div class="container narrow">
       <blockquote class="quote">一張先人相片，不只是影像，而是家人對至親最後的記憶。我們以尖端數碼技術，配合莊重、細心及尊重的態度，修復相片瑕疵、整理背景與儀容——同時堅持保留先人原有的五官、神韻與個人特徵，致力還原最自然、慈祥且具尊嚴的容顏。</blockquote>
       <h2 class="h3">支援本地及海外付款</h2>
-      <p class="muted">每筆訂單以港幣（HKD）結算，一口價收費，已包最多 3 次修改，詳見<a href="/rules/">服務規則</a>。本服務只提供電子檔，不設實體相片沖印、相框或石碑製作。</p>
+      <p class="muted">每筆訂單以港幣（HKD）結算，一口價收費，已包最多 3 次修改，詳見<a href="/rules/">服務規則</a>。本服務只提供電子檔，不設曬相、相架或石碑製作。</p>
       <Payments />
     </div>
   </section>

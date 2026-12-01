@@ -1,5 +1,5 @@
 ---
-// 修復前後對比：拖曳滑桿（鍵盤亦可用）
+// 修復前後對比：拉動滑桿（鍵盤亦可用）
 interface Props {
   before: string; after: string; beforeAlt: string; afterAlt: string;
   ratio?: string;            // 例如 '4/5'、'16/9'
@@ -15,7 +15,7 @@ const { before, after, beforeAlt, afterAlt, ratio = '4/5', vertical = false, cap
     <div class="before"><img src={before} alt={beforeAlt} loading={eager ? 'eager' : 'lazy'} decoding="async" /></div>
     <span class="lbl l1">修復前</span><span class="lbl l2">修復後</span>
     <div class="handle" aria-hidden="true"><span></span></div>
-    <input type="range" min="0" max="100" value="50" aria-label={vertical ? '上下拖曳比較修復前後' : '左右拖曳比較修復前後'} />
+    <input type="range" min="0" max="100" value="50" aria-label={vertical ? '上下拉動比較修復前後' : '左右拉動比較修復前後'} />
   </div>
   {caption && <figcaption>{caption}</figcaption>}
 </figure>

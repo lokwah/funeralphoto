@@ -17,9 +17,9 @@ const items = [
     tags: ['舊相修復', '背景整理', '色彩校正'], price: `HK$${PRICES.pet}`, unit: '張', order: true,
   },
   {
-    id: 'usb', img: '/assets/usb.jpg', alt: 'USB-C 雙插頭隨身碟備份實物相片',
-    title: 'USB-C 雙插頭隨身碟備份',
-    text: '除電子檔交付外，客戶可額外選購 USB-C 雙插頭隨身碟，作為修復相片的實體備份，適合殯儀館播放、保存先人相片、日後沖印或作家庭紀念用途。此為獨立商品，並非修復服務必須項目。',
+    id: 'usb', img: '/assets/usb.jpg', alt: 'USB-C 雙頭 USB 手指備份實物相片',
+    title: 'USB-C 雙頭 USB 手指備份',
+    text: '除電子檔交付外，客人可額外選購 USB-C 雙頭 USB 手指，作為修復相片的實體備份，適合殯儀館播放、保存先人相片、日後曬相或作家庭紀念用途。此為獨立商品，並非修復服務必須項目。',
     tags: ['USB-C & USB-A', '支援手機／平板／電腦', '香港包郵'], price: `HK$${PRICES.usb}`, unit: '件', order: true,
   },
   {
@@ -38,7 +38,7 @@ const schema = items.map((i) => ({
 ---
 <Base
   title="上門長者肖像拍攝・寵物遺照・USB 備份・悼念冊"
-  description={`香港上門長者肖像拍攝 HK$${PRICES.elder}、寵物遺照修復 HK$${PRICES.pet}、USB-C 隨身碟備份 HK$${PRICES.usb}，以及喪禮悼念冊設計及製作。`}
+  description={`香港上門長者肖像拍攝 HK$${PRICES.elder}、寵物遺照修復 HK$${PRICES.pet}、USB-C 雙頭 USB 手指備份 HK$${PRICES.usb}，以及喪禮悼念冊設計及製作。`}
   crumbs={[{ label: '服務', href: '/services/portrait/' }, { label: '其他服務' }]}
   schema={schema}
 >
