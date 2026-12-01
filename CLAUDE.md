@@ -12,7 +12,9 @@
   - 暫時唔開 email；舊 cPanel DNS 記錄（cpanel/webmail/whm/webdisk/cpcontacts/cpcalendars）搬時清走
 - Cloudflare Worker `funeralphoto`（帳戶 Lokwahk@gmail.com），`wrangler.jsonc` 設定靜態 assets = dist
   - UAT 網址：https://funeralphoto.skyblue-jobs.workers.dev/
-  - Production branch 暫時設做 `astro-rebuild`；搬 domain 前 merge 去 main，再改返 production branch 做 `main`
+  - Production branch：`main`（2026-12-01 已 merge）；之後改動照「開分支 → preview → Eddy 確認 → merge main」
+  - Cloudflare zone `funeralphoto.com.hk`（Free）：Worker custom domain www + 根域名；Redirect Rule「Root to www」301；Always Use HTTPS 開咗；AI 爬蟲全部 Allow
+  - Nameserver：maleah.ns.cloudflare.com、rex.ns.cloudflare.com（Eddy 喺 hostingspeed 改）
 - 安全標頭：Cloudflare 用 `public/_headers`；Vercel（過渡期）用 `vercel.json`。兩邊 CSP 要一致
 - Google tag：GTM-K87JX333，Google 官方「Install manually」snippet，放喺 `src/layouts/Base.astro` `<head>` 最前，唔好改
 - 工作流程：開分支 → push → 預覽網址俾 Eddy 睇 → Eddy 確認先 merge main
