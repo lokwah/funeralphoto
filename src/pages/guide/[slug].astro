@@ -30,7 +30,7 @@ const article = {
     <div class="container narrow">
       <span class="eyebrow">實用指南</span>
       <h1>{d.title}</h1>
-      <p class="byline muted">{SITE.company}・更新：<time datetime={d.updated}>{d.updated}</time></p>
+      <p class="byline muted">{SITE.company}</p>
       <div class:list={['prose', { draft: d.draft }]}><Content /></div>
       {d.related.length > 0 && (
         <aside class="related">

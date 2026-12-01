@@ -22,7 +22,7 @@ const posts = (await getCollection('guide')).sort((a, b) => a.data.order - b.dat
             <a class="card" href={`/guide/${p.id}/`}>
               <h2 class="h3">{p.data.title}</h2>
               <p class="muted">{p.data.description}</p>
-              <span class="meta">{p.data.draft ? '撰寫中' : `更新：${p.data.updated}`}</span>
+              {p.data.draft && <span class="meta">撰寫中</span>}
             </a>
           </li>
         ))}
