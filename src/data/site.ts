@@ -42,5 +42,5 @@ export const NAV = [
   },
   { label: '實用指南', href: '/guide/' },
   { label: '常見問題', href: '/faq/' },
-  { label: '關於我哋', href: '/about/' },
+  { label: '關於我們', href: '/about/' },
 ];
