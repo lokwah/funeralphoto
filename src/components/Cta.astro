@@ -1,10 +1,10 @@
 ---
 // 頁尾行動區：訂購 + WhatsApp
-import { SITE, wa } from '../data/site';
+import { SITE, TURNAROUND, wa } from '../data/site';
 interface Props { title?: string; text?: string; waText?: string; orderLabel?: string }
 const {
   title = '準備好相片，就可以開始',
-  text = 'WhatsApp 傳送 2–3 張候選相片，免費初步評估；確認後網上落單，一口價收費，不另收費。',
+  text = `WhatsApp 傳送 2–3 張候選相片，免費初步評估；確認後網上落單，一口價收費，不另收費，由落單到完成一般需時 ${TURNAROUND}。`,
   waText = 'Hi',
   orderLabel = '網上訂購',
 } = Astro.props;

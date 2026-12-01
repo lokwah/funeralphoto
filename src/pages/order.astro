@@ -1,26 +1,57 @@
 ---
 import Base from '../layouts/Base.astro';
-import Steps from '../components/Steps.astro';
 import Payments from '../components/Payments.astro';
-import { SITE, PRICES, wa } from '../data/site';
+import { SITE, PRICES, TURNAROUND, wa } from '../data/site';
+
+const steps = [
+  {
+    t: 'WhatsApp 傳相，免費初步評估',
+    d: '傳 2–3 張候選相片俾我們，講明用途（車頭相、靈堂相、瓷相、石碑相等）。我們會於一個工作天內回覆，話你可以點樣處理。',
+    tips: ['用 WhatsApp「文件」方式或 HD 傳送原相，避免畫質被壓縮；亦可 email', '手機相、合照、舊相都可以，唔使搵到完美嘅相'],
+  },
+  {
+    t: '網上落單及付款',
+    d: `填寫網上訂購表格並付款。一口價 HK$${PRICES.single}／一人一張，雙人合葬 HK$${PRICES.double}，不另收費。`,
+    tips: ['付款頁面開唔到，可以 WhatsApp 我們改用 FPS 或銀行過數', '落單前請細閱服務規則'],
+  },
+  {
+    t: '講清楚製作要求，確認草稿',
+    d: '付款後請話俾我們知以下資料，我們會先做草稿俾你確認，你一次過列明所有修改位置。',
+    tips: ['以邊張相嘅樣貌為準', '彩色定黑白', '背景（預設純白）', '衣服（預設不改）', '雙人：兩位先人嘅左右位置（一般面向墓碑時男右女左）', '石碑／瓷相：石廠要求嘅尺寸同比例'],
+  },
+  {
+    t: '修改、確認，email 交付',
+    d: `確認草稿後最多 3 次修改，每次一個工作天內回覆。你以文字確認最終版本後，我們會 email 2250 × 3000 高清 JPG 電子檔俾你。由落單到完成一般需時 ${TURNAROUND}。`,
+    tips: ['收唔到 email，請檢查垃圾郵件匣', '如有急切時間要求，請落單前 WhatsApp 講明'],
+  },
+];
 ---
 <Base
   title="點樣訂購"
-  description={`訂購車頭相及遺照修復：WhatsApp 傳相免費初步評估，網上落單付款，一口價 HK$${PRICES.single}／張，雙人合葬 HK$${PRICES.double}。接受 VISA、Mastercard、PayPal、PayMe、FPS 及銀行過數。`}
+  description={`訂購車頭相及遺照修復：WhatsApp 傳相免費初步評估，網上落單付款，一口價 HK$${PRICES.single}／張，雙人合葬 HK$${PRICES.double}，由落單到完成一般 ${TURNAROUND}。接受 VISA、Mastercard、PayPal、PayMe、FPS 及銀行過數。`}
   crumbs={[{ label: '點樣訂購' }]}
 >
   <section class="section first">
     <div class="container">
       <div class="section-head">
         <span class="eyebrow">點樣訂購</span>
-        <h1>由選相到交付，三個步驟</h1>
-        <p class="lead">先 WhatsApp 傳相免費評估，確認後網上落單。一口價 HK${PRICES.single}／張，雙人合葬 HK${PRICES.double}，不另收費。</p>
+        <h1>由傳相到收到電子檔，四個步驟</h1>
+        <p class="lead">一口價 HK${PRICES.single}／張，雙人合葬 HK${PRICES.double}，不另收費。由落單到完成一般需時 {TURNAROUND}。</p>
         <div class="btn-row">
           <a class="btn btn-gold" href={SITE.formUrl} target="_blank" rel="noopener">網上訂購表格</a>
           <a class="btn btn-line" href={wa()} target="_blank" rel="noopener">WhatsApp 免費初步評估</a>
         </div>
       </div>
-      <Steps />
+      <ol class="steps">
+        {steps.map((s, i) => (
+          <li class="card">
+            <span class="num">0{i + 1}</span>
+            <h2 class="h3">{s.t}</h2>
+            <p>{s.d}</p>
+            <ul class="check-list small">{s.tips.map((t) => <li>{t}</li>)}</ul>
+          </li>
+        ))}
+      </ol>
     </div>
   </section>
 
@@ -29,8 +60,7 @@ import { SITE, PRICES, wa } from '../data/site';
       <h2>付款方式</h2>
       <p class="muted">每筆訂單以港幣（HKD）結算，一口價收費，已包最多 3 次修改。</p>
       <Payments />
-      <p class="mt">落單前請細閱 <a href="/rules/">相片修復服務規則</a>。</p>
-      <div class="todo">【待補】改成 4 步流程；註明原相用 WhatsApp「文件／HD」或 email 傳送（避免壓縮）；指明以邊張相嘅樣貌為準；雙人左右位置；背景選擇；急件安排。</div>
+      <p class="mt">落單前請細閱 <a href="/rules/">相片修復服務規則</a>；未搵到合適相片，可以先睇 <a href="/guide/choose-photo/">點樣揀車頭相用嘅相片</a>。</p>
     </div>
   </section>
 </Base>
@@ -38,6 +68,11 @@ import { SITE, PRICES, wa } from '../data/site';
 <style>
   .first { padding-top: 40px; }
   .btn-row { margin-top: 24px; }
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .num { display: inline-block; font-size: 15px; font-weight: 500; color: var(--gold); border: 1px solid var(--gold); border-radius: 999px; padding: 2px 12px; margin-bottom: 16px; }
+  .h3 { font-size: var(--fs-h3); }
+  .steps p { color: var(--ivory-dim); }
+  .check-list.small { gap: 6px; font-size: var(--fs-sm); color: var(--ivory-dim); }
   .mt { margin-top: 24px; }
-  .todo { margin-top: 32px; }
+  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
 </style>

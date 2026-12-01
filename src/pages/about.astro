@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
-import { SITE } from '../data/site';
+import { SITE, TURNAROUND, wa } from '../data/site';
+import { GOOGLE_PROFILE_URL } from '../data/reviews';
 ---
 <Base
   title="關於我哋"
@@ -15,16 +16,36 @@ import { SITE } from '../data/site';
       <p class="lead">由 {SITE.company} 營運。</p>
       <blockquote class="quote">一張先人相片，不只是影像，而是家人對至親最後的記憶。我們以尖端數碼技術，配合莊重、細心及尊重的態度，修復舊相瑕疵、整理背景與儀容——同時堅持保留先人原有的五官、神韻與個人特徵，致力還原最自然、慈祥且具尊嚴的容顏。</blockquote>
 
+      <h2>我們做咩</h2>
+      <p>我們專門製作車頭相、靈堂相、先人相，以及合葬用嘅雙人瓷相、石碑相。大部分家屬手上只有手機生活照或者合照，我們幫你裁出先人、整理背景同儀容，執成莊重得體嘅肖像；泛黃破損嘅舊相亦可以修復。全程網上進行，香港同海外家屬都可以委託。</p>
+
+      <h2>我們點樣做</h2>
+      <ul class="check-list">
+        <li>製作前先了解用途同要求：以邊張相嘅樣貌為準、彩色定黑白、背景、衣服，雙人相嘅左右位置，以及石廠要求嘅尺寸</li>
+        <li>以 AI 輔助修復，再由人手逐處細修同核對，例如眉毛、髮線、眼神等 AI 未夠準確嘅細節</li>
+        <li>先俾草稿確認，再按你一次過列明嘅要求修改，最多 3 次</li>
+        <li>由落單到完成一般需時 {TURNAROUND}，每次修改一個工作天內回覆</li>
+      </ul>
+
       <h2>保留神韻原則</h2>
       <p>我們不會擅自改變先人的五官、年齡、表情或個人神韻。如相片本身有嚴重缺損，會先清楚說明可修復範圍，再由家屬決定是否進行。</p>
 
+      <h2>收費清楚</h2>
+      <p>一口價，不另收費：已包修復、整理背景、色彩校正、最多 3 次修改同高清電子檔。詳見<a href="/rules/">服務規則</a>。</p>
+
+      <h2>家屬評價</h2>
+      <p>客人喺 Google 商家檔案留低嘅評價，可以直接睇原文。<a href={GOOGLE_PROFILE_URL} target="_blank" rel="noopener">喺 Google 睇評價 →</a></p>
+
       <h2>私隱</h2>
-      <p>您提供嘅相片只用作製作用途。確認最終版本後 30 日內，我哋會喺電腦同雲端刪除製作用嘅相片檔案。</p>
+      <p>您提供嘅相片只用作製作用途。確認最終版本後 30 日內，我哋會喺電腦同雲端刪除製作用嘅相片檔案。網站上嘅示範相片，均已得到客人同意。</p>
 
       <h2>服務範圍</h2>
       <p>本服務以電子檔修復為主，不設實體相片沖印、相框或石碑製作。</p>
 
-      <div class="todo">【待補】公司背景、點樣做（修復方法、人手把關）、點解可信（經驗、客人評價／Google 商家檔案連結）、服務時間。</div>
+      <h2>聯絡我們</h2>
+      <p>WhatsApp：<a href={wa()} target="_blank" rel="noopener">{SITE.phoneDisplay}</a>　Email：<a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+
+      <div class="todo">【待補】服務時間（例如星期幾、幾點至幾點回覆 WhatsApp），同埋公司背景（例如幾時開始提供呢項服務）。唔肯定嘅可以唔寫。</div>
     </div>
   </section>
   <Cta />
@@ -35,4 +56,5 @@ import { SITE } from '../data/site';
   .quote { margin: 24px 0 48px; padding-left: 24px; border-left: 2px solid var(--gold); font-size: var(--fs-lg); line-height: 2; }
   h2 { font-size: var(--fs-h3); margin-top: 40px; }
   .todo { margin-top: 40px; }
+  .check-list { margin-bottom: 8px; }
 </style>

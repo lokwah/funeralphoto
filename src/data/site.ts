@@ -11,8 +11,11 @@ export const SITE = {
     'https://docs.google.com/forms/d/e/1FAIpQLSf457xOfiPYH9YBGjIJ4xzu6OHuA3pLVe3rDS6pabatgHRIsQ/viewform?usp=headerapp',
   ogImage: '/assets/og-image.jpg',
   // 全站預設更新日期；個別頁面可以自己傳 updated 覆蓋
-  updated: '2026-11-28',
+  updated: '2026-12-01',
 };
+
+// 由落單到完成嘅一般時間
+export const TURNAROUND = '2–3 個工作天';
 
 export const wa = (text = 'Hi') => `https://wa.me/85297854872?text=${encodeURIComponent(text)}`;
 

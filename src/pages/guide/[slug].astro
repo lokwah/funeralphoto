@@ -49,6 +49,13 @@ const article = {
   .prose :global(h2) { font-size: var(--fs-h3); margin-top: 40px; }
   .prose :global(ul), .prose :global(ol) { padding-left: 1.4em; }
   .prose :global(li) { margin-bottom: 6px; }
+  .prose :global(p:first-child) { font-size: var(--fs-lg); }
+  .prose :global(strong) { color: var(--gold-bright); font-weight: 500; }
+  .prose :global(img) { width: 100%; border-radius: var(--r-card); border: 1px solid var(--line); margin-top: 8px; }
+  .prose :global(em) { font-style: normal; font-size: var(--fs-sm); color: var(--muted); }
+  .prose :global(table) { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: var(--fs-sm); }
+  .prose :global(th), .prose :global(td) { text-align: left; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .prose :global(th) { color: var(--muted); font-weight: 400; }
   .prose.draft :global(blockquote) { margin: 0; border: 1px dashed var(--gold); border-radius: var(--r-card); padding: 16px 20px; color: var(--gold-bright); font-size: var(--fs-sm); }
   .prose.draft :global(blockquote p) { margin: 0; }
   .related { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); }

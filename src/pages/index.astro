@@ -4,7 +4,7 @@ import Steps from '../components/Steps.astro';
 import Compare from '../components/Compare.astro';
 import Payments from '../components/Payments.astro';
 import Cta from '../components/Cta.astro';
-import { SITE, PRICES, wa } from '../data/site';
+import { SITE, PRICES, TURNAROUND, wa } from '../data/site';
 import { REVIEWS, GOOGLE_PROFILE_URL } from '../data/reviews';
 
 // 客人最常見嘅情況：有手機相，但張相唔啱做車頭相
@@ -37,7 +37,7 @@ const offers = {
 ---
 <Base
   title={`香港車頭相及遺照修復服務｜手機相都可以｜一口價 HK$${PRICES.single}`}
-  description={`只有手機相、合照，或者背景亂、衫唔夠端莊？我哋幫你執成莊重得體嘅車頭相、靈堂相。一口價 HK$${PRICES.single}／張，雙人合葬瓷相 HK$${PRICES.double}，包最多 3 次修改，不另收費。WhatsApp 傳相免費初步評估。`}
+  description={`只有手機相、合照，或者背景亂、衫唔夠端莊？我哋幫你執成莊重得體嘅車頭相、靈堂相。一口價 HK$${PRICES.single}／張，雙人合葬瓷相 HK$${PRICES.double}，包最多 3 次修改，不另收費，${TURNAROUND}完成。WhatsApp 傳相免費初步評估。`}
   schema={[offers]}
 >
   <link slot="head" rel="preload" as="image" href="/assets/samples/sample-e-after.jpg" fetchpriority="high" />
@@ -49,7 +49,7 @@ const offers = {
         <span class="eyebrow">香港車頭相 · 遺照修復</span>
         <h1>手機相都可以，<br /><span class="gold">執成莊重得體嘅車頭相</span></h1>
         <p class="lead">只有生活照、合照，或者張相背景亂、衫唔夠端莊？我們幫你裁出先人、整理背景與儀容，堅持保留五官與神韻。</p>
-        <p class="price-line">一口價 <strong>HK${PRICES.single}</strong> / 張・雙人合葬 <strong>HK${PRICES.double}</strong>・不另收費</p>
+        <p class="price-line">一口價 <strong>HK${PRICES.single}</strong> / 張・雙人合葬 <strong>HK${PRICES.double}</strong>・不另收費<br />由落單到完成 <strong>{TURNAROUND}</strong></p>
         <div class="btn-row">
           <a class="btn btn-gold" href="/order/">點樣訂購</a>
           <a class="btn btn-line" href={wa()} target="_blank" rel="noopener">WhatsApp 免費初步評估</a>
