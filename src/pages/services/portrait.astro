@@ -58,7 +58,7 @@ const service = {
           <a class="btn btn-line" href={wa()} target="_blank" rel="noopener">WhatsApp 查詢</a>
         </div>
       </div>
-      <div class="hero-cmp"><Compare before="/assets/samples/sample-e-before.jpg" after="/assets/samples/sample-e-after.jpg" beforeAlt="修復前：酒樓聚會生活照，側面、背景雜亂" afterAlt="修復後：正面莊重肖像，純白背景" ratio="3/4" eager caption="生活照轉正面，換上純白背景" /></div>
+      <div class="hero-cmp"><Compare before="/assets/samples/sample-e-before.webp" after="/assets/samples/sample-e-after.webp" beforeAlt="修復前：酒樓聚會生活照，側面、背景雜亂" afterAlt="修復後：正面莊重肖像，純白背景" ratio="3/4" eager caption="生活照轉正面，換上純白背景" /></div>
     </div>
   </section>
 
@@ -91,7 +91,7 @@ const service = {
       </div>
       <div class="grid grid-3">
         {samples.map((s) => (
-          <Compare before={`/assets/samples/sample-${s.b}-before.jpg`} after={`/assets/samples/sample-${s.b}-after.jpg`} beforeAlt={`修復前：${s.alt}`} afterAlt="修復後：莊重個人肖像" caption={s.cap} ratio="3/4" />
+          <Compare before={`/assets/samples/sample-${s.b}-before.webp`} after={`/assets/samples/sample-${s.b}-after.webp`} beforeAlt={`修復前：${s.alt}`} afterAlt="修復後：莊重個人肖像" caption={s.cap} ratio="3/4" />
         ))}
       </div>
     </div>
@@ -109,7 +109,7 @@ const service = {
         <video id="oldVideo" muted playsinline preload="none" poster="/assets/video/hero-poster.jpg" width="880" height="496" controls aria-label="舊相修復成莊重遺照的示範短片">
           <source src="/assets/video/hero.mp4" type="video/mp4" />
         </video>
-        <div class="mt"><Compare before="/assets/before.jpg" after="/assets/after.jpg" beforeAlt="修復前：破損泛黃舊相" afterAlt="修復後：金框莊重遺照" ratio="1000/558" /></div>
+        <div class="mt"><Compare before="/assets/before.webp" after="/assets/after.webp" beforeAlt="修復前：破損泛黃舊相" afterAlt="修復後：金框莊重遺照" ratio="1000/558" /></div>
       </div>
     </div>
   </section>
