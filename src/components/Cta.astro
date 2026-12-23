@@ -5,7 +5,7 @@ interface Props { title?: string; text?: string; waText?: string; orderLabel?: s
 const {
   title = '準備好相片，就可以開始',
   text = `WhatsApp 傳送 2–3 張候選相片，免費初步評估；確認後網上落單，一口價收費，不另收費，由落單到完成一般需時 ${TURNAROUND}。`,
-  waText = 'Hi',
+  waText, // 冇傳就用 wa() 嘅預設訊息
   orderLabel = '網上訂購',
 } = Astro.props;
 ---

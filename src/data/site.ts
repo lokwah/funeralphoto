@@ -19,7 +19,8 @@ export const SITE = {
 // 由落單到完成嘅一般時間
 export const TURNAROUND = '2–3 個工作天';
 
-export const wa = (text = 'Hi') => `https://wa.me/85297854872?text=${encodeURIComponent(text)}`;
+// WhatsApp 連結；預設開頭訊息只改呢度。撳掣追蹤喺 src/layouts/Base.astro
+export const wa = (text = '查詢車頭相？') => `https://wa.me/85297854872?text=${encodeURIComponent(text)}`;
 
 export const PRICES = {
   single: 300,

@@ -97,6 +97,27 @@ const fontHref = 'https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400
   </main>
   <Footer updated={updated} />
   <MobileBar />
+  <!-- WhatsApp 撳掣追蹤：全站一個 listener，送 GA4 事件 whatsapp_click（唔包電話號碼） -->
+  <script>
+    const WA_HOSTS = ['wa.me', 'api.whatsapp.com'];
+    const locationOf = (el: Element) =>
+      el.closest('.mbar') ? 'mobile_bar' : el.closest('footer') ? 'footer' : el.closest('header.nav') ? 'header' : 'content';
+
+    const track = (e: MouseEvent) => {
+      // 只計左鍵／鍵盤（click）同中鍵（auxclick）；唔攔截，WhatsApp 照常打開
+      if (e.type === 'auxclick' && e.button !== 1) return;
+      try {
+        const link = (e.target as Element | null)?.closest?.<HTMLAnchorElement>('a[href]');
+        if (!link || !WA_HOSTS.includes(link.hostname)) return;
+        (window as any).gtag?.('event', 'whatsapp_click', {
+          page_path: window.location.pathname,
+          button_location: locationOf(link),
+        });
+      } catch { /* 追蹤失敗唔可以影響撳掣 */ }
+    };
+    document.addEventListener('click', track, true);
+    document.addEventListener('auxclick', track, true);
+  </script>
 </body>
 </html>
 
