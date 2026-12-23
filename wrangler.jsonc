@@ -2,6 +2,8 @@
 {
   "name": "funeralphoto",
   "compatibility_date": "2026-11-01",
+  // 分支預覽（wrangler preview）需要呢個設定，留空就得
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
