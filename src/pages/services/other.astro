@@ -9,6 +9,7 @@ const items = [
     title: '香港上門長者肖像拍攝',
     text: '如家中長者行動不便、在醫院或安老院休養，不適合前往影樓，我們可安排攝影師上門，於長者熟悉、安靜的環境，拍攝端莊自然的肖像，全程約 30 分鐘，拍攝後即場選相。',
     tags: ['上門 30 分鐘', '即場選相', '同一規格交付'], price: `HK$${PRICES.elder}`, unit: '次', order: true,
+    more: { href: '/guide/prepare-in-advance/', label: '同屋企人一齊，預早準備車頭相' },
   },
   {
     id: 'pet', img: '/assets/pets.webp', alt: '寵物遺照及紀念相片修復示範相片',
@@ -41,6 +42,7 @@ const schema = items.map((i) => ({
   description={`香港上門長者肖像拍攝 HK$${PRICES.elder}、寵物遺照修復 HK$${PRICES.pet}、USB-C 雙頭 USB 手指備份 HK$${PRICES.usb}，以及喪禮悼念冊設計及製作。`}
   crumbs={[{ label: '服務', href: '/services/portrait/' }, { label: '其他服務' }]}
   schema={schema}
+  updated="2026-12-25"
 >
   <section class="section first">
     <div class="container">
@@ -56,6 +58,7 @@ const schema = items.map((i) => ({
             <div>
               <h2 class="h3">{i.title}</h2>
               <p class="muted">{i.text}</p>
+              {i.more && <p><a href={i.more.href}>{i.more.label} →</a></p>}
               <div class="tags">{i.tags.map((t) => <span class="tag">{t}</span>)}</div>
               <p class="price">{i.price} {i.unit && <small>/ {i.unit}</small>}</p>
               <div class="btn-row">
