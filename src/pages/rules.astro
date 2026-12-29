@@ -2,11 +2,11 @@
 import Base from '../layouts/Base.astro';
 import Cta from '../components/Cta.astro';
 import { RULES } from '../data/rules';
-import { wa } from '../data/site';
+import { PRICES, wa } from '../data/site';
 ---
 <Base
   title="相片修復服務規則"
-  description="車頭相及遺照修復服務規則：草稿、最多 3 次修改、超出收費、修改範圍、私隱及保存期、退款安排。落單前請細閱。"
+  description={`車頭相及遺照修復服務規則：我們先提供草稿，包最多 3 次修改，超出後每次另收 HK$${PRICES.extraRevision}；最終版本以 email 交付高清電子檔，之後不再修改。另有修改範圍、效果說明、相片私隱及退款安排，請於落單前細閱。`}
   crumbs={[{ label: '服務規則' }]}
   updated="2026-12-25"
 >
