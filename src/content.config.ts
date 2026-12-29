@@ -8,6 +8,8 @@ const guide = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // 指南列表卡片同 llms.txt 用嘅短句；冇寫就用 description
+    summary: z.string().optional(),
     updated: z.string(),
     order: z.number().default(99),
     draft: z.boolean().default(false),

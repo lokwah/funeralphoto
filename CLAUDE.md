@@ -18,6 +18,8 @@
 - 安全標頭：Cloudflare 用 `public/_headers`；Vercel（過渡期）用 `vercel.json`。兩邊 CSP 要一致
 - Google tag：GTM-K87JX333，Google 官方「Install manually」snippet，放喺 `src/layouts/Base.astro` `<head>` 最前，唔好改
 - WhatsApp 追蹤：全站一個 listener（`Base.astro` 底部）用 `gtag()` 送 GA4 事件 `whatsapp_click`（`page_path`、`button_location` = header／footer／mobile_bar／content；唔好放電話號碼）。預設開頭訊息喺 `site.ts` 嘅 `wa()`；雙人合葬同其他服務頁保留自己嘅訊息
+- IndexNow：`scripts/indexnow.mjs`，key 檔喺 `public/<key>.txt`（公開，唔係密碼）。只喺 Cloudflare production Deploy command 行：`node scripts/indexnow.mjs prepare; npx wrangler deploy && node scripts/indexnow.mjs submit`；同線上 `/indexnow-manifest.json` 比對，只提交新增或有改動嘅頁；失敗只記 log。全部重交：`npm run build` 後 `node scripts/indexnow.mjs submit --all --force`
+- 指南 `description` = 搜尋結果用（80–120 字）；`summary`（可選）= 指南列表卡片同 llms.txt 短句
 - 工作流程：開分支 → push → 預覽網址俾 Eddy 睇 → Eddy 確認先 merge main
 
 ## 結構

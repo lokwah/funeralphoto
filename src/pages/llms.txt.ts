@@ -22,6 +22,6 @@ export const GET: APIRoute = async () => {
 - [相片修復服務規則](${u('/rules/')})
 - [點樣訂購](${u('/order/')})
 - [關於我們](${u('/about/')})
-${posts.length ? `\n## 實用指南\n${posts.map((p) => `- [${p.data.title}](${u(`/guide/${p.id}/`)})：${p.data.description}`).join('\n')}\n` : ''}`;
+${posts.length ? `\n## 實用指南\n${posts.map((p) => `- [${p.data.title}](${u(`/guide/${p.id}/`)})：${p.data.summary ?? p.data.description}`).join('\n')}\n` : ''}`;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 };
